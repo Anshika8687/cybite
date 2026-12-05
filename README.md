@@ -38,3 +38,15 @@ It uses sample data only (no backend or payment gateway), as required.
 - Payment Methods, Help & Support and Settings in the Account menu show a message only.
 - Google sign-in is a demo button.
 - Product photos are free-license images.
+
+  ## 📥 Download
+
+Download the latest APK and install Cybite on your Android device.
+
+[Download Latest Release](../../releases/latest)
+
+## 🚀 Installation
+1. Download the APK from Releases.
+2. Allow installation from unknown sources if prompted.
+3. Install and launch Cybite.
+
